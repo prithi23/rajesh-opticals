@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rajesh Opticals - Activity Log</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#060d6d;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#101d7f;
+color:white;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:20px;
+font-weight:600;
+}
+
+.logo img{
+width:35px;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+align-items:center;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+opacity:0.7;
+}
+
+.logout-btn{
+background:#ff4b4b;
+padding:8px 18px;
+border-radius:8px;
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+.logout-btn:hover{
+background:#e73a3a;
+}
+
+
+/* MAIN CONTAINER */
+
+.container{
+width:90%;
+max-width:1100px;
+margin:60px auto;
+}
+
+
+/* CARD */
+
+.card{
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+
+/* TITLE */
+
+.title{
+font-size:28px;
+font-weight:600;
+margin-bottom:25px;
+text-align:center;
+color:#333;
+}
+
+
+/* CLEAR BUTTON */
+
+.clear-btn{
+float:right;
+background:#ff4b4b;
+color:white;
+border:none;
+padding:8px 16px;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.clear-btn:hover{
+background:#e33a3a;
+}
+
+
+/* TABLE */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+thead{
+background:#1e8a96;
+color:white;
+}
+
+th,td{
+padding:14px;
+text-align:center;
+}
+
+tbody tr{
+border-bottom:1px solid #ddd;
+transition:0.2s;
+}
+
+tbody tr:hover{
+background:#f7f9fb;
+transform:scale(1.01);
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div class="logo">
+<img src="logo.png">
+RAJESH OPTICALS
+</div>
+
+<div class="nav-links">
+
+<a href="dashboard.html">Home</a>
+<a href="patient-records.html">Patient Records</a>
+<a href="activity-log.html">Activity Log</a>
+<a href="admin.html">Admin</a>
+<a href="notifications.html">Notifications</a>
+
+<a href="login.html" class="logout-btn">Logout</a>
+
+</div>
+
+</div>
+
+
+
+<!-- PAGE CONTENT -->
+
+<div class="container">
+
+<div class="card">
+
+<div class="title">User Activity Log</div>
+
+<button class="clear-btn">Clear All Logs</button>
+
+
+<table>
+
+<thead>
+<tr>
+<th>User ID</th>
+<th>Status</th>
+<th>Name</th>
+<th>Time</th>
+<th>Action</th>
+</tr>
+</thead>
+
+
+<tbody>
+
+<tr>
+<td>1</td>
+<td>admin logged in</td>
+<td>admin</td>
+<td>2026-03-06 13:50:24</td>
+<td>Login</td>
+</tr>
+
+<tr>
+<td>1</td>
+<td>admin logged in</td>
+<td>admin</td>
+<td>2026-03-06 13:50:23</td>
+<td>Login</td>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Success</td>
+<td>admin</td>
+<td>2025-12-23 02:31:46</td>
+<td>Logout</td>
+</tr>
+
+<tr>
+<td>1</td>
+<td>admin logged in</td>
+<td>admin</td>
+<td>2025-12-23 02:31:24</td>
+<td>Login</td>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Success</td>
+<td>admin</td>
+<td>2025-12-23 02:31:21</td>
+<td>Logout</td>
+</tr>
+
+<tr>
+<td>1</td>
+<td>admin logged in</td>
+<td>admin</td>
+<td>2025-12-22 17:59:33</td>
+<td>Login</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+
+</body>
+</html>

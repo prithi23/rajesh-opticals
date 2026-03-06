@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rajesh Opticals - Notifications</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(90deg,#071b8f,#15032c);
+}
+
+
+/* NAVBAR */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+   padding:15px 40px;/* keep same spacing */
+    color:white;
+
+    background: linear-gradient(90deg,#14015a,#111312);
+
+    border:none;        /* remove border */
+    box-shadow:none;    /* remove thick shadow line */
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:20px;
+font-weight:600;
+}
+
+.logo img{
+width:35px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+}
+
+.nav-links a:hover{
+opacity:0.8;
+}
+
+.logout-btn{
+    background:#ff4d4d;
+    padding:8px 16px;
+    border-radius:8px;
+    color:white;
+    font-weight:500;
+}
+
+
+.logout-btn:hover{
+background:#e73a3a;
+}
+
+
+
+/* MAIN CONTAINER */
+
+.container{
+width:90%;
+max-width:1100px;
+margin:50px auto;
+}
+
+
+
+/* MAIN CARD */
+
+.card{
+background:white;
+border-radius:18px;
+padding:35px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+
+
+/* HEADER */
+
+.top-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.admin-info{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.avatar{
+width:55px;
+height:55px;
+background:#1a38b0;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:600;
+font-size:22px;
+border-radius:12px;
+}
+
+.admin-name{
+font-weight:600;
+font-size:18px;
+}
+
+.admin-phone{
+color:#777;
+font-size:14px;
+}
+
+.clear-btn{
+background:#e53935;
+border:none;
+padding:10px 18px;
+color:white;
+border-radius:8px;
+cursor:pointer;
+font-weight:500;
+}
+
+.clear-btn:hover{
+background:#d32f2f;
+}
+
+
+
+/* TITLE */
+
+.title{
+font-size:22px;
+font-weight:600;
+margin-top:10px;
+}
+
+.subtitle{
+color:#7b8a9a;
+margin:8px 0 25px 0;
+font-size:14px;
+}
+
+
+
+/* MESSAGE BOX */
+
+.message-box{
+background:#fafafa;
+border-radius:14px;
+padding:20px;
+margin-bottom:25px;
+border-left:6px solid #1fa187;
+}
+
+.message-title{
+font-weight:600;
+margin-bottom:5px;
+}
+
+.message-meta{
+font-size:13px;
+color:#7b8a9a;
+margin-bottom:10px;
+}
+
+.message-content{
+background:#f1f3f6;
+padding:15px;
+border-radius:8px;
+font-family:monospace;
+font-size:14px;
+line-height:1.6;
+}
+
+</style>
+</head>
+
+
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div class="logo">
+<img src="logo.png">
+RAJESH OPTICALS
+</div>
+
+<div class="nav-links">
+
+<a href="dashboard.html">Home</a>
+<a href="patient-records.html">Patient Records</a>
+<a href="activity-log.html">Activity Log</a>
+<a href="admin.html">Admin</a>
+<a href="notifications.html">Notifications</a>
+
+<a href="login.html" class="logout-btn">Logout</a>
+
+</div>
+
+</div>
+
+
+<!-- PAGE CONTENT -->
+
+<div class="container">
+
+<div class="card">
+
+
+<div class="top-header">
+
+<div class="admin-info">
+
+<div class="avatar">AD</div>
+
+<div>
+<div class="admin-name">admin</div>
+<div class="admin-phone">+91 7418799524</div>
+</div>
+
+</div>
+
+<button class="clear-btn">Clear Messages</button>
+
+</div>
+
+
+
+<div class="title">WhatsApp Message History</div>
+
+<div class="subtitle">
+This page shows the exact WhatsApp messages that were automatically sent by the system.
+</div>
+
+
+
+<!-- MESSAGE -->
+
+<div class="message-box">
+
+<div class="message-title">new_patient</div>
+
+<div class="message-meta">
+To: +91 7418799524 • 12/23/2025, 2:13:01 AM
+</div>
+
+<div class="message-content">
+🔔 New patient added<br>
+Name: NITHYANANTHAM<br>
+Branch: Tirupattur<br>
+Date: 2025-12-23 02:13
+</div>
+
+</div>
+
+
+
+<!-- MESSAGE -->
+
+<div class="message-box">
+
+<div class="message-title">new_patient</div>
+
+<div class="message-meta">
+To: +91 7418799524 • 12/22/2025, 6:25:56 PM
+</div>
+
+<div class="message-content">
+🔔 New patient added<br>
+Name: NITHYANANTHAM<br>
+Branch: Tirupattur<br>
+Date: 2025-12-22 18:25
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</body>
+</html>

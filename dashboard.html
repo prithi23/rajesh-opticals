@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rajesh Opticals Dashboard</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("dashbackground.jpeg");
+
+background-size:cover;
+background-position:center;
+min-height:100vh;
+color:white;
+
+}
+
+
+/* NAVBAR */
+
+.navbar{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px 60px;
+
+background:linear-gradient(90deg,#1f2937,#111827);
+
+box-shadow:0 5px 20px rgba(0,0,0,0.5);
+
+}
+
+.logo{
+
+font-size:20px;
+font-weight:700;
+letter-spacing:2px;
+
+}
+
+.nav-links{
+
+display:flex;
+gap:30px;
+align-items:center;
+
+}
+
+.nav-links a{
+
+text-decoration:none;
+color:#e5e7eb;
+font-size:15px;
+transition:0.3s;
+
+}
+
+.nav-links a:hover{
+
+color:#60a5fa;
+
+}
+
+.logout{
+
+background:#ef4444;
+padding:8px 20px;
+border-radius:8px;
+color:white;
+
+}
+
+
+/* MAIN */
+
+.container{
+
+text-align:center;
+margin-top:80px;
+
+}
+
+.container h1{
+
+font-size:32px;
+margin-bottom:50px;
+font-weight:600;
+
+}
+
+
+/* CARDS */
+
+.cards{
+
+display:flex;
+justify-content:center;
+gap:50px;
+flex-wrap:wrap;
+
+}
+
+
+.card{
+
+width:260px;
+height:170px;
+
+border-radius:18px;
+
+background:rgba(255,255,255,0.12);
+
+backdrop-filter:blur(10px);
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+box-shadow:0 8px 25px rgba(0,0,0,0.6);
+
+transition:all 0.4s ease;
+
+cursor:pointer;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+/* CARD HOVER ANIMATION */
+
+.card:hover{
+
+transform:translateY(-10px) scale(1.05);
+
+box-shadow:0 15px 40px rgba(0,0,0,0.8);
+
+background:rgba(255,255,255,0.18);
+
+}
+
+
+/* ICON */
+
+.card span{
+
+font-size:40px;
+margin-bottom:10px;
+transition:0.3s;
+
+}
+
+.card:hover span{
+
+transform:scale(1.2) rotate(5deg);
+
+}
+
+
+/* CARD TITLE */
+
+.card h3{
+
+font-weight:500;
+letter-spacing:0.5px;
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+<div class="navbar">
+
+<div class="logo">
+RAJESH OPTICALS
+</div>
+
+<div class="nav-links">
+
+<a href="dashboard.html">Home</a>
+<a href="patient-records.html">Patient Records</a>
+<a href="activity-log.html">Activity Log</a>
+<a href="admin.html">Admin</a>
+<a href="notifications.html">Notifications</a>
+
+<a class="logout" href="login.html">Logout</a>
+
+</div>
+
+</div>
+
+
+<!-- MAIN -->
+
+<div class="container">
+
+<h1>Quick Access</h1>
+
+
+<div class="cards">
+
+<div class="card" onclick="location.href='patient-records.html'">
+
+<span>➕</span>
+<h3>Add New Patient</h3>
+
+</div>
+
+
+<div class="card" onclick="location.href='notifications.html'">
+
+<span>💳</span>
+<h3>View Payments</h3>
+
+</div>
+
+
+<div class="card" onclick="location.href='activity-log.html'">
+
+<span>⏱</span>
+<h3>Activity Log</h3>
+
+</div>
+
+</div>
+
+</div>
+
+
+</body>
+</html>
