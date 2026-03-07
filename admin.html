@@ -4,229 +4,177 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Rajesh Opticals - Admin</title>
+<title>Admin Panel - Rajesh Opticals</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Serif:wght@400;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
 <style>
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
+:root{
+--primary:#335e8d;
+--cyan:#ffffff;
+--purple:#ffffff;
+--glass:rgba(255,255,255,0.08);
+--border:rgba(255,255,255,0.15);
+--text:#ffffff;
 }
 
 body{
-background:#051b7c;
+margin:0;
+font-family:'sans-serif',Arial, Helvetica, sans-serif;
+background:radial-gradient(circle at top right,#216c8d,#0d1b2a);
+color:var(--text);
+display:flex;
+min-height:100vh;
 }
 
-/* NAVBAR */
+/* SIDEBAR */
 
-/* NAVBAR */
-
-.navbar{
+.sidebar{
+width:260px;
+background:var(--glass);
+backdrop-filter:blur(20px);
+border-right:1px solid var(--border);
+padding:30px 0;
 display:flex;
-justify-content:space-between;
+flex-direction:column;
 align-items:center;
-padding:15px 40px;
-background:linear-gradient(90deg,#0d0874,#404dde,#062620);
-color:white;
-box-shadow:0 4px 10px rgba(0,0,0,0.15);
 }
 
 .logo{
+font-family:'times new roman',serif;
+font-size:22px;
+color:var(--cyan);
+margin-bottom:40px;
+}
+
+.sidebar ul{
+list-style:none;
+padding:0;
+width:100%;
+}
+
+.sidebar ul li{
+padding:15px 25px;
+cursor:pointer;
 display:flex;
+gap:15px;
 align-items:center;
-gap:10px;
-font-size:20px;
-font-weight:600;
+color:#fff8f8;
+transition:.3s;
 }
 
-.logo img{
-width:35px;
-height:35px;
+.sidebar ul li:hover{
+background:var(--glass);
+color:var(--cyan);
+border-left:3px solid var(--cyan);
 }
 
-.nav-links{
-display:flex;
-align-items:center;
-gap:35px;
+.sidebar i{
+width:25px;
+text-align:center;
 }
 
-.nav-links a{
-text-decoration:none;
-color:white;
-font-weight:500;
-font-size:15px;
-transition:0.25s;
+/* MAIN */
+
+.main{
+flex:1;
+padding:40px;
 }
 
-.nav-links a:hover{
-opacity:0.8;
-transform:translateY(-2px);
-}
-
-.logout-btn{
-background:#ff4b4b;
-padding:8px 18px;
-border-radius:8px;
-color:white;
-font-weight:500;
-}
-
-.logout-btn:hover{
-background:#e53935;
-}
-/* CONTAINER */
-
-.container{
-width:90%;
-max-width:1100px;
-margin:60px auto;
+.main h1{
+font-family:'serif';
+color:var(--cyan);
+margin-bottom:30px;
 }
 
 /* CARD */
 
 .card{
-background:white;
-padding:40px;
+background:var(--glass);
+backdrop-filter:blur(15px);
+border:1px solid var(--border);
 border-radius:15px;
-box-shadow:0 8px 25px rgba(0,0,0,0.1);
-transition:0.3s;
+padding:30px;
+margin-bottom:30px;
+transition:.3s;
 }
 
 .card:hover{
-transform:translateY(-8px);
-box-shadow:0 20px 40px rgba(0,0,0,0.15);
-}
-
-/* TITLE */
-
-.title{
-font-size:28px;
-font-weight:600;
-text-align:center;
-margin-bottom:25px;
-color:#333;
-}
-
-/* LOGO CENTER */
-
-.center-logo{
-display:block;
-margin:0 auto 15px auto;
-width:80px;
+transform:translateY(-6px);
+box-shadow:0 15px 30px rgba(0,255,255,0.2);
 }
 
 /* FORM */
 
-.form-grid{
+.form{
 display:grid;
-grid-template-columns:1fr 1fr;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
 gap:20px;
-margin-bottom:20px;
 }
 
 input,select{
 padding:12px;
-border-radius:8px;
-border:1px solid #ccc;
-font-size:15px;
-outline:none;
-transition:0.2s;
-}
-
-input:focus,select:focus{
-border-color:#2c6fa3;
-}
-
-/* BUTTON */
-
-.create-btn{
-width:100%;
-padding:14px;
-background:#c99700;
 border:none;
 border-radius:8px;
-color:white;
-font-size:16px;
-font-weight:500;
+background:rgba(255,255,255,0.1);
+color:rgb(0, 0, 0);
+outline:none;
+}
+
+button{
+padding:12px 20px;
+border:none;
+border-radius:8px;
+background:var(--cyan);
 cursor:pointer;
-transition:0.3s;
-}
-
-.create-btn:hover{
-background:#b58500;
-transform:translateY(-2px);
-}
-
-/* TABLE TITLE */
-
-.sub-title{
-font-size:22px;
-margin-top:30px;
-margin-bottom:15px;
-font-weight:600;
+font-weight:bold;
 }
 
 /* TABLE */
 
+.table-box{
+overflow-x:auto;
+}
+
 table{
 width:100%;
 border-collapse:collapse;
-margin-top:10px;
 }
 
-thead{
-background:#16b68a;
-color:white;
+th{
+background:rgba(255, 255, 255, 0.3);
+padding:15px;
+text-align:left;
+font-family:'Orbitron';
 }
 
-th,td{
-padding:14px;
-text-align:center;
+td{
+padding:15px;
+border-top:1px solid var(--border);
 }
 
-tbody tr{
-border-bottom:1px solid #ddd;
-transition:0.2s;
+tr:hover{
+background:rgba(255,255,255,0.05);
 }
 
-tbody tr:hover{
-background:#f8fafc;
-transform:scale(1.01);
-}
+/* ACTION BUTTONS */
 
-/* DELETE BUTTON */
-
-.delete-btn{
-background:#e74c3c;
-border:none;
-padding:8px 14px;
-color:white;
+.btn{
+padding:6px 12px;
 border-radius:6px;
+border:none;
 cursor:pointer;
-transition:0.3s;
+font-size:12px;
 }
 
-.delete-btn:hover{
-background:#c0392b;
-transform:scale(1.05);
+.edit{
+background:#f39c12;
 }
 
-/* RESPONSIVE */
-
-@media(max-width:768px){
-
-.form-grid{
-grid-template-columns:1fr;
-}
-
-.nav-links{
-display:none;
-}
-
+.delete{
+background:#e74c3c;
 }
 
 </style>
@@ -234,42 +182,60 @@ display:none;
 
 <body>
 
-<!-- NAVBAR -->
+<!-- SIDEBAR -->
 
-<div class="navbar">
+<div class="sidebar">
 
-<div class="logo">
-<img src="logo.png">
-<span>RAJESH OPTICALS</span>
+<div class="logo">Rajesh Opticals</div>
+
+<ul>
+
+<li onclick="location.href='dashboard.html'">
+<i class="fas fa-home"></i> Dashboard
+</li>
+
+<li onclick="location.href='patient-records.html'">
+<i class="fas fa-user-injured"></i> Patient Records
+</li>
+
+<li onclick="location.href='activity-log.html'">
+<i class="fas fa-history"></i> Activity Log
+</li>
+
+<li onclick="location.href='admin.html'">
+<i class="fas fa-user-shield"></i> Admin
+</li>
+
+<li onclick="location.href='notifications.html'">
+<i class="fas fa-bell"></i> Notifications
+</li>
+
+<li onclick="location.href='login.html'">
+<i class="fas fa-sign-out-alt"></i> Logout
+</li>
+
+</ul>
+
 </div>
 
-<div class="nav-links">
 
-<a href="dashboard.html">Home</a>
-<a href="patient-records.html">Patient Records</a>
-<a href="activity-log.html">Activity Log</a>
-<a href="admin.html">Admin</a>
-<a href="notifications.html">Notifications</a>
+<!-- MAIN CONTENT -->
 
-<a href="login.html" class="logout-btn">Logout</a>
+<div class="main">
 
-</div>
+<h1>Admin Management</h1>
 
-</div>
-
-<!-- PAGE CONTENT -->
-
-<div class="container">
+<!-- ADD ADMIN -->
 
 <div class="card">
 
-<img src="logo.png" class="center-logo">
+<h3>Add New Admin</h3>
 
-<div class="title">User Signup & Management</div>
+<div class="form">
 
-<!-- FORM -->
-
-<div class="form-grid">
+<input type="text" placeholder="Admin Name">
+<input type="email" placeholder="Email">
+<input type="password" placeholder="Password">
 
 <select>
 <option>Select Role</option>
@@ -277,28 +243,30 @@ display:none;
 <option>Staff</option>
 </select>
 
-<input type="text" placeholder="Username">
-
-<input type="password" placeholder="Password">
-
-<input type="password" placeholder="Confirm Password">
+<button>Add User</button>
 
 </div>
 
-<button class="create-btn">Create Account</button>
+</div>
 
-<!-- USERS TABLE -->
 
-<div class="sub-title">Existing Accounts</div>
+<!-- ADMIN TABLE -->
+
+<div class="card">
+
+<h3>System Users</h3>
+
+<div class="table-box">
 
 <table>
 
 <thead>
 <tr>
 <th>ID</th>
-<th>Username</th>
+<th>Name</th>
+<th>Email</th>
 <th>Role</th>
-<th>Action</th>
+<th>Actions</th>
 </tr>
 </thead>
 
@@ -306,14 +274,35 @@ display:none;
 
 <tr>
 <td>1</td>
-<td>admin</td>
-<td>admin</td>
-<td><button class="delete-btn">Delete</button></td>
+<td>Admin</td>
+<td>admin@rajeshopticals.com</td>
+<td>Admin</td>
+
+<td>
+<button class="btn edit">Edit</button>
+<button class="btn delete">Delete</button>
+</td>
+
+</tr>
+
+<tr>
+<td>2</td>
+<td>Staff User</td>
+<td>staff@rajeshopticals.com</td>
+<td>Staff</td>
+
+<td>
+<button class="btn edit">Edit</button>
+<button class="btn delete">Delete</button>
+</td>
+
 </tr>
 
 </tbody>
 
 </table>
+
+</div>
 
 </div>
 
